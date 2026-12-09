@@ -19,8 +19,8 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  DOTNET10: '10.0.15'
-  DOTNET10_SDK: '10.0.404'
+  DOTNET10: '10.0.16'
+  DOTNET10_SDK: '10.0.405'
 
 jobs:
   setup:
