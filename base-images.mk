@@ -5,8 +5,8 @@ BASE_IMAGE_VERSION_SUFFIX := -alpine3.25
 RUNTIME_BASE_IMAGE_REPOSITORY := mcr.microsoft.com/dotnet/aspnet
 SDK_BASE_IMAGE_REPOSITORY := mcr.microsoft.com/dotnet/sdk
 
-BASE_IMAGE_DIGEST_aspnet_10.0.16-alpine3.25 := sha256:3ba74c4b828c5a814f17b7089997ad2f03833b660349d0e2b1f6ef986260026a
-BASE_IMAGE_DIGEST_sdk_10.0.405-alpine3.25 := sha256:387c6d03fd3d1c40cbed7278696f4d14707462572cced757781090524d007048
+BASE_IMAGE_DIGEST_aspnet_10.0.16-alpine3.25 := sha256:1a4be4c6917001c0b73a6274eaac9527babfc805d9b8bc9e2922a7b515daef8d
+BASE_IMAGE_DIGEST_sdk_10.0.405-alpine3.25 := sha256:13358777d2b00b97ba6b357a97a16907f57a87c36755c8acc78870a0a12f367c
 
 # Fail before building when a version or variant has no reviewed pin.
 pinned_image = $(1):$(2)@$(or $(BASE_IMAGE_DIGEST_$(notdir $(1))_$(2)),$(error No base image digest for $(1):$(2); update base-images.mk))
